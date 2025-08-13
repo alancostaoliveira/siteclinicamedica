@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato - Clínica Vida Saudável</title>
+  </head>
+  <body>
+    <!-- Usando uma tabela para estruturar o layout, conforme o template base -->
+    <table
+      border="5"
+      width="900"
+      align="center"
+      cellpadding="10"
+      cellspacing="0"
+    >
+      <!-- INÍCIO MENU -->
+      <tr>
+        <td colspan="2" bgcolor="#f0f0f0">
+          <nav>
+            <a href="index.html">Página Principal</a> |
+            <a href="sobre.html">Sobre a clínica</a> |
+            <a href="horario.html">Horário de Atendimento</a> |
+            <a href="contato.html">Contato</a>
+          </nav>
+        </td>
+      </tr>
+      <!-- FIM MENU -->
+
+      <!-- INÍCIO HEADER -->
+      <tr>
+        <td colspan="2">
+          <header>
+            <!-- Lembre-se de trocar "images/header_contato.jpg" pelo caminho da sua imagem -->
+            <img
+              src="images/header_contato.jpg"
+              alt="Telefone e ícones de contato"
+              width="900"
+            />
+          </header>
+        </td>
+      </tr>
+      <!-- FIM HEADER -->
+
+      <!-- INÍCIO CONTENT -->
+      <tr>
+        <td colspan="2">
+          <main>
+            <h1>Entre em Contato</h1>
+            <p>
+              Estamos sempre disponíveis para atendê-lo. Utilize um dos canais
+              abaixo ou preencha o formulário.
+            </p>
+
+            <p><strong>Telefone:</strong> (11) 1234-5678</p>
+            <p><strong>WhatsApp:</strong> (11) 91234-5678</p>
+            <p>
+              <strong>Endereço:</strong> Rua da Saúde, 123 - Bairro Bem-Estar -
+              Cidade Feliz / UF
+            </p>
+
+            <!-- Iframe do Google Maps -->
+            <h3>Nossa Localização</h3>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.098042502864!2d-46.65657188502263!3d-23.56409198468134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0x2063e375fe7e7b03!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1678886580588!5m2!1spt-BR!2sbr"
+              width="880"
+              height="300"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+
+            <!-- Formulário de Contato -->
+            <h3>Formulário de Contato</h3>
+            <form action="#" method="post">
+              <label for="nome">Nome:</label><br />
+              <input type="text" id="nome" name="nome" size="50" /><br /><br />
+
+              <label for="email">E-mail:</label><br />
+              <input
+                type="email"
+                id="email"
+                name="email"
+                size="50"
+              /><br /><br />
+
+              <label for="assunto">Assunto:</label><br />
+              <input
+                type="text"
+                id="assunto"
+                name="assunto"
+                size="50"
+              /><br /><br />
+
+              <label for="mensagem">Mensagem:</label><br />
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="6"
+                cols="52"
+              ></textarea
+              ><br /><br />
+
+              <button type="submit">Enviar</button>
+              <button type="reset">Limpar</button>
+            </form>
+          </main>
+        </td>
+      </tr>
+      <!-- FIM CONTENT -->
+
+      <!-- INÍCIO FOOTER -->
+      <tr>
+        <td colspan="2" align="center" bgcolor="#e0e0e0">
+          <footer>
+            <p>
+              <strong>Clínica Vida Saudável</strong> - Cuidando de você e sua
+              família.
+            </p>
+            <p>
+              Endereço: Rua da Saúde, 123 - Bairro Bem-Estar - Cidade Feliz / UF
+              | Contato: (11) 1234-5678
+            </p>
+          </footer>
+        </td>
+      </tr>
+      <!-- FIM FOOTER -->
+    </table>
+  </body>
+</html>
